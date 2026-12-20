@@ -14,7 +14,7 @@
     target = "assets/scss/katex.scss"
   [[module.mounts]]
     source = "dist/fonts"
-    target = "static/fonts"
+    target = "assets/fonts"
   [[module.mounts]]
     source = 'layouts'
     target = 'layouts'

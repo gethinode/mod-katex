@@ -15,7 +15,7 @@ title = 'Test site for mod-katex'
     target = "static/katex.css"
   [[module.imports.mounts]]
     source = "dist/fonts"
-    target = "static/fonts"
+    target = "assets/fonts"
   [[module.imports.mounts]]
     source = "dist/katex.js"
     target = "static/js/katex.js"

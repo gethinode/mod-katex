@@ -40,14 +40,14 @@
   "homepage": "https://gethinode.com",
   "packageManager": "pnpm@11.8.0+sha512.c1f5e7c4cb241c8f174b743851d82f42b802324afc8b0f116b96adb15aa06664948dde36960a3ba1079ba5b4b29dd0140135b94b5b5f5263592249d68e555f26",
   "devDependencies": {
-    "@semantic-release/exec": "^7.1.0",
-    "@semantic-release/git": "^11.0.1",
+    "@semantic-release/exec": "^8.0.1",
+    "@semantic-release/git": "^12.0.0",
     "cpy-cli": "^7.0.0",
     "hugo-extended": "0.170.0",
     "katex": "^0.19.1",
     "replace-in-files-cli": "^4.0.0",
-    "rimraf": "^6.1.4",
-    "semantic-release": "^26.0.1"
+    "rimraf": "^6.1.5",
+    "semantic-release": "^26.0.3"
   },
   "release": {
     "branches": "main",

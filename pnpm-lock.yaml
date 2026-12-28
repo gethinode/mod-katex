@@ -24,8 +24,8 @@ importers:
         specifier: 0.170.0
         version: 0.170.0(patch_hash=92db866b70b875ea0aa801d7f7c13bb67aea8bd0a3bdab25c71135df07252bed)
       katex:
-        specifier: ^0.19.1
-        version: 0.19.1
+        specifier: ^0.19.2
+        version: 0.19.2
       replace-in-files-cli:
         specifier: ^4.0.0
         version: 4.0.0
@@ -353,8 +353,8 @@ packages:
   color-name@1.1.4:
     resolution: {integrity: sha512-dOy+3AuW3a2wNbZHIuMZpTcgjGuLU/uBL/ubcZF9OXbDo8ff4O8yVp5Bf0efS8uEoYo5q4Fx7dY9OgQGXgAsQA==}
 
-  commander@15.0.0:
-    resolution: {integrity: sha512-z67u4ZhzCL/Tydu1lJARtEZYWbWaN7oYLHbsuzocr6y4N6WZAagG3RQ4FW61V1/0+jImpj293XfrcYnd1qxtPg==}
+  commander@15.1.0:
+    resolution: {integrity: sha512-cgnQ88TRrWcC7pVq46RzJVRMktu3W2RcbnoidnfBsl1bmDCBwJS/udcIZpKoCrbAYYaCqsz1yZCVIgbIaU3ddQ==}
     engines: {node: '>=22.12.0'}
 
   config-chain@1.1.13:
@@ -563,8 +563,8 @@ packages:
     resolution: {integrity: sha512-kVCxPF3vQM/N0B1PmoqVUqgHP+EeVjmZSQn+1oCRPxd2P21P2F19lIgbR3HBosbB1PUhOAoctJnfEn2GbN2eZA==}
     engines: {node: '>=18'}
 
-  git-log-parser@1.2.1:
-    resolution: {integrity: sha512-PI+sPDvHXNPl5WNOErAK05s3j0lgwUzMN6o8cyQrDaKfT3qd7TmNJKeXX+SknI5I0QhG5fVPAEwSY4tRGDtYoQ==}
+  git-log-parser@1.2.2:
+    resolution: {integrity: sha512-yPMOXuhp3r3znnSvoKSggnGKOC1NVmGUN59HqUo2ThLi4C/XZ58PMzwrNQM7Tp6Ud8SG37yBs+DFYdEUcMAbkQ==}
 
   glob-parent@5.1.2:
     resolution: {integrity: sha512-AOIgSQCepiJYwP3ARnGx+5VnTu2HBYdzbGP45eLw1vr3zB3vZLeyed1sC9hnbcOc9/SrMyM5RPQrkGz4aS9Zow==}
@@ -741,8 +741,8 @@ packages:
     resolution: {integrity: sha512-Qush0uP+G8ZScpGMZvHUiRfI0YBWuB3gVBYlI0v0vvOJt5FLicco+IkP0a50LqTTQhmts/m6tP5SWE+USyIvcQ==}
     engines: {node: '>=12.20'}
 
-  katex@0.19.1:
-    resolution: {integrity: sha512-jG8uKntjSEcm2EpQOh0XturpPuuC9r3Sq5HLHdsFdWZT27E672SF19QEi+of0/YeOy15lDgRhKvr5614uRrEfA==}
+  katex@0.19.2:
+    resolution: {integrity: sha512-4r4PIvWU9ocypqm5oshBhZlpaXLcZe0Xij7w8bdryFC0XPpa2iBt6RrojtnrcpeWMQeMKTjscLRzsMnj6LMl3g==}
     hasBin: true
 
   load-json-file@4.0.0:
@@ -771,8 +771,8 @@ packages:
   lodash.uniqby@4.7.0:
     resolution: {integrity: sha512-e/zcLx6CSbmaEgFHCA7BnoQKyCtKMxnuWrJygbwPs/AIn+IMKl66L8/s+wBUn5LRw2pZx3bUHibiV1b6aTWIww==}
 
-  lru-cache@11.6.4:
-    resolution: {integrity: sha512-DGhmmNO2DWLt3F78HM4TyqPfT3sFdQMOwqKvDRqdLfBPBnPeyGrXi+haxlZqTEKiyHO0RPNnlJVs5DrqvTAg+w==}
+  lru-cache@11.6.8:
+    resolution: {integrity: sha512-i5hM0ZXY5JtjWdztpdosleuUR+K6aeGoSVFH/Z7lDjIqUnnBtE/2HtDUvlunLvWM1o/iGRUmjzV6mN1iDgtCyA==}
     engines: {node: 20 || >=22}
 
   make-asynchronous@1.1.0:
@@ -1173,8 +1173,8 @@ packages:
   spdx-license-ids@3.0.24:
     resolution: {integrity: sha512-cLS9TtWkIQFyLkJ3/5aFQAOHOSKTlOs/7WDut/XPSdjom1fJhUdkepeJAKXa9Y05+FabHd0sti+Et559vDtkpQ==}
 
-  split2@1.0.0:
-    resolution: {integrity: sha512-NKywug4u4pX/AZBB1FCPzZ6/7O+Xhz1qMVbzTvvKvikjO99oPN87SkK08mEY9P63/5lWjK+wgOOgApnTg5r6qg==}
+  split2@2.2.0:
+    resolution: {integrity: sha512-RAb22TG39LhI31MbreBgIuKiIKhVsawfTgEGqKHTK87aG+ul/PB8Sqoi3I7kVdRWiCfrKxK3uo4/YUkpNvhPbw==}
 
   stream-combiner2@1.1.1:
     resolution: {integrity: sha512-3PnJbYgS56AeWgtKF5jtJRT6uFJe56Z0Hc5Ngg/6sI6rIt8iiMBTa9cvdyFfpMQjaVHr8dusbNeFGIIonxOvKw==}
@@ -1558,7 +1558,7 @@ snapshots:
       execa: 10.2.1
       figures: 6.1.0
       get-stream: 6.0.1
-      git-log-parser: 1.2.1
+      git-log-parser: 1.2.2
       hook-std: 4.0.0
       hosted-git-info: 10.1.1
       import-from-esm: 2.0.0
@@ -1787,7 +1787,7 @@ snapshots:
 
   color-name@1.1.4: {}
 
-  commander@15.0.0: {}
+  commander@15.1.0: {}
 
   config-chain@1.1.13:
     dependencies:
@@ -1997,11 +1997,11 @@ snapshots:
       '@sec-ant/readable-stream': 0.4.1
       is-stream: 4.0.1
 
-  git-log-parser@1.2.1:
+  git-log-parser@1.2.2:
     dependencies:
       argv-formatter: 1.0.0
       spawn-error-forwarder: 1.0.0
-      split2: 1.0.0
+      split2: 2.2.0
       stream-combiner2: 1.1.1
       through2: 2.0.5
       traverse: 0.6.8
@@ -2049,11 +2049,11 @@ snapshots:
 
   hosted-git-info@10.1.1:
     dependencies:
-      lru-cache: 11.6.4
+      lru-cache: 11.6.8
 
   hosted-git-info@9.0.3:
     dependencies:
-      lru-cache: 11.6.4
+      lru-cache: 11.6.8
 
   http-proxy-agent@9.1.0:
     dependencies:
@@ -2159,9 +2159,9 @@ snapshots:
 
   junk@4.0.1: {}
 
-  katex@0.19.1:
+  katex@0.19.2:
     dependencies:
-      commander: 15.0.0
+      commander: 15.1.0
 
   load-json-file@4.0.0:
     dependencies:
@@ -2187,7 +2187,7 @@ snapshots:
 
   lodash.uniqby@4.7.0: {}
 
-  lru-cache@11.6.4: {}
+  lru-cache@11.6.8: {}
 
   make-asynchronous@1.1.0:
     dependencies:
@@ -2487,7 +2487,7 @@ snapshots:
 
   spdx-license-ids@3.0.24: {}
 
-  split2@1.0.0:
+  split2@2.2.0:
     dependencies:
       through2: 2.0.5
 

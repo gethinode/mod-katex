@@ -24,8 +24,8 @@ importers:
         specifier: 0.170.0
         version: 0.170.0(patch_hash=92db866b70b875ea0aa801d7f7c13bb67aea8bd0a3bdab25c71135df07252bed)
       katex:
-        specifier: ^0.19.3
-        version: 0.19.3
+        specifier: ^0.19.4
+        version: 0.19.4
       replace-in-files-cli:
         specifier: ^4.0.0
         version: 4.0.0
@@ -741,8 +741,8 @@ packages:
     resolution: {integrity: sha512-Qush0uP+G8ZScpGMZvHUiRfI0YBWuB3gVBYlI0v0vvOJt5FLicco+IkP0a50LqTTQhmts/m6tP5SWE+USyIvcQ==}
     engines: {node: '>=12.20'}
 
-  katex@0.19.3:
-    resolution: {integrity: sha512-4iKRB0YN9h4gtFxOWZWS/Xhsn3+H7ltGNOcba6xU+TJVpqPmW3F8ExZtfJHiAZsbXUonadt9JNXRxxf6cvExzA==}
+  katex@0.19.4:
+    resolution: {integrity: sha512-A6BFAST8DIJsneMOcyX59AYfUi7CMul1Mr37YVBLGtXNaSvhY0LBLZPffzlrLtWz2eAtV2DYrR6RkK1rvq2aXw==}
     hasBin: true
 
   load-json-file@4.0.0:
@@ -2159,7 +2159,7 @@ snapshots:
 
   junk@4.0.1: {}
 
-  katex@0.19.3:
+  katex@0.19.4:
     dependencies:
       commander: 15.1.0
 
